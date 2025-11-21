@@ -1,0 +1,57 @@
+# Page snapshot
+
+```yaml
+- heading "StudentMS" [level=4]
+- text: 👋 Welcome,
+- strong
+- navigation:
+  - link " Dashboard":
+    - /url: /Dashboard
+  - text:  Students  Departments  Leave Applications  Attendance
+  - link " Logout":
+    - /url: /Auth/Logout
+- heading " Leave Requests" [level=2]
+- link " New Request":
+  - /url: /LeaveRequests/Create
+- table:
+  - rowgroup:
+    - row "StartDate EndDate LeaveType Reason Status AppliedOn Actions":
+      - cell "StartDate"
+      - cell "EndDate"
+      - cell "LeaveType"
+      - cell "Reason"
+      - cell "Status"
+      - cell "AppliedOn"
+      - cell "Actions"
+  - rowgroup:
+    - row "2025-06-01 2025-06-04 Sick Leave Sickness Approved 2025-06-22":
+      - cell "2025-06-01"
+      - cell "2025-06-04"
+      - cell "Sick Leave"
+      - cell "Sickness"
+      - cell "Approved"
+      - cell "2025-06-22"
+      - cell:
+        - group:
+          - link "":
+            - /url: /LeaveRequests/Edit/1
+          - link "":
+            - /url: /LeaveRequests/Details/1
+          - link "":
+            - /url: /LeaveRequests/Delete/1
+    - row "2025-07-01 2025-07-05 Sick Leave Medical leave due to flu Pending 2025-06-22":
+      - cell "2025-07-01"
+      - cell "2025-07-05"
+      - cell "Sick Leave"
+      - cell "Medical leave due to flu"
+      - cell "Pending"
+      - cell "2025-06-22"
+      - cell:
+        - group:
+          - link "":
+            - /url: /LeaveRequests/Edit/2
+          - link "":
+            - /url: /LeaveRequests/Details/2
+          - link "":
+            - /url: /LeaveRequests/Delete/2
+```

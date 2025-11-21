@@ -1,0 +1,102 @@
+# Page snapshot
+
+```yaml
+- heading "StudentMS" [level=4]
+- text: 👋 Welcome,
+- strong
+- navigation:
+  - link " Dashboard":
+    - /url: /Dashboard
+  - text:  Students  Departments  Leave Applications  Attendance
+  - link " Logout":
+    - /url: /Auth/Logout
+- heading " Students" [level=2]
+- link " Add Student":
+  - /url: /Students/Create
+- table:
+  - rowgroup:
+    - row "FullName Email Phone Address Gender DateOfBirth EnrollmentDate Status CreatedAt Actions":
+      - cell "FullName"
+      - cell "Email"
+      - cell "Phone"
+      - cell "Address"
+      - cell "Gender"
+      - cell "DateOfBirth"
+      - cell "EnrollmentDate"
+      - cell "Status"
+      - cell "CreatedAt"
+      - cell "Actions"
+  - rowgroup:
+    - row "Ahmed Bilal ahmed@example.com 1234567890 123 Main Street Male 2001-01-01 2024-09-01 Active 2025-06-21":
+      - cell "Ahmed Bilal"
+      - cell "ahmed@example.com"
+      - cell "1234567890"
+      - cell "123 Main Street"
+      - cell "Male"
+      - cell "2001-01-01"
+      - cell "2024-09-01"
+      - cell "Active"
+      - cell "2025-06-21"
+      - cell:
+        - group:
+          - link "":
+            - /url: /Students/Edit/4
+          - link "":
+            - /url: /Students/Details/4
+          - link "":
+            - /url: /Students/Delete/4
+    - row "Ahmed Bilal ahmed@example.com 1234567890 123 Main Street Male 2001-01-01 2024-09-01 Active 2025-06-21":
+      - cell "Ahmed Bilal"
+      - cell "ahmed@example.com"
+      - cell "1234567890"
+      - cell "123 Main Street"
+      - cell "Male"
+      - cell "2001-01-01"
+      - cell "2024-09-01"
+      - cell "Active"
+      - cell "2025-06-21"
+      - cell:
+        - group:
+          - link "":
+            - /url: /Students/Edit/5
+          - link "":
+            - /url: /Students/Details/5
+          - link "":
+            - /url: /Students/Delete/5
+    - row "Ahmed Bilal ahmed@example.com 1234567890 123 Main Street Male 2001-01-01 2024-09-01 Active 2025-06-21":
+      - cell "Ahmed Bilal"
+      - cell "ahmed@example.com"
+      - cell "1234567890"
+      - cell "123 Main Street"
+      - cell "Male"
+      - cell "2001-01-01"
+      - cell "2024-09-01"
+      - cell "Active"
+      - cell "2025-06-21"
+      - cell:
+        - group:
+          - link "":
+            - /url: /Students/Edit/6
+          - link "":
+            - /url: /Students/Details/6
+          - link "":
+            - /url: /Students/Delete/6
+    - row "Ahmed Bilal ahmed@example.com 1234567890 123 Main Street Male 2001-01-01 2024-09-01 Active 2025-06-21":
+      - cell "Ahmed Bilal"
+      - cell "ahmed@example.com"
+      - cell "1234567890"
+      - cell "123 Main Street"
+      - cell "Male"
+      - cell "2001-01-01"
+      - cell "2024-09-01"
+      - cell "Active"
+      - cell "2025-06-21"
+      - cell:
+        - group:
+          - link "":
+            - /url: /Students/Edit/7
+          - link "":
+            - /url: /Students/Details/7
+          - link "":
+            - /url: /Students/Delete/7
+```

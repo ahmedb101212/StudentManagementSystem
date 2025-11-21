@@ -1,0 +1,57 @@
+﻿@model IEnumerable<StudentManagementSystem.Models.LeaveRequest>
+
+@{
+    ViewData["Title"] = "Leave Requests";
+    Layout = "~/Views/Shared/_DashboardLayout.cshtml";
+}
+
+<div class="header mb-4">
+    <h2><i class="bi bi-journal-text"></i> Leave Requests</h2>
+    <a asp-action="Create" class="btn btn-primary">
+        <i class="bi bi-plus-circle"></i> New Request
+    </a>
+</div>
+
+<div class="table-card">
+    <div class="table-responsive">
+        <table class="table table-hover align-middle text-center">
+            <thead class="table-dark">
+                <tr>
+                    <th>@Html.DisplayNameFor(model => model.First().StartDate)</th>
+                    <th>@Html.DisplayNameFor(model => model.First().EndDate)</th>
+                    <th>@Html.DisplayNameFor(model => model.First().LeaveType)</th>
+                    <th>@Html.DisplayNameFor(model => model.First().Reason)</th>
+                    <th>@Html.DisplayNameFor(model => model.First().Status)</th>
+                    <th>@Html.DisplayNameFor(model => model.First().AppliedOn)</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@item.StartDate.ToString("yyyy-MM-dd")</td>
+                        <td>@item.EndDate.ToString("yyyy-MM-dd")</td>
+                        <td>@item.LeaveType</td>
+                        <td>@item.Reason</td>
+                        <td>@item.Status</td>
+                        <td>@item.AppliedOn.ToString("yyyy-MM-dd")</td>
+                        <td>
+                            <div class="btn-group" role="group">
+                                <a asp-action="Edit" asp-route-id="@item.LeaveId" class="btn btn-sm btn-outline-warning" title="Edit">
+                                    <i class="bi bi-pencil"></i>
+                                </a>
+                                <a asp-action="Details" asp-route-id="@item.LeaveId" class="btn btn-sm btn-outline-info" title="Details">
+                                    <i class="bi bi-eye"></i>
+                                </a>
+                                <a asp-action="Delete" asp-route-id="@item.LeaveId" class="btn btn-sm btn-outline-danger" title="Delete">
+                                    <i class="bi bi-trash"></i>
+                                </a>
+                            </div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

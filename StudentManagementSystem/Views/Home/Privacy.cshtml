@@ -1,0 +1,71 @@
+﻿@{
+    ViewData["Title"] = "Privacy Policy";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            <div class="card shadow border-0 p-4">
+                <h2 class="mb-4 text-primary"><i class="bi bi-shield-lock-fill me-2"></i>Privacy Policy</h2>
+
+                <p class="text-muted">Last updated: May 26, 2025</p>
+
+                <p>
+                    At <strong>Student Management System</strong>, we value your privacy. This Privacy Policy outlines how we collect, use, and protect your information.
+                </p>
+
+                <h5 class="mt-4">1. Information We Collect</h5>
+                <ul>
+                    <li>Student details like name, email, class, and gender.</li>
+                    <li>Attendance records and leave applications.</li>
+                    <li>Login and activity logs for system monitoring and security.</li>
+                </ul>
+
+                <h5 class="mt-4">2. How We Use Your Information</h5>
+                <ul>
+                    <li>To manage student profiles and academic records effectively.</li>
+                    <li>To generate attendance reports and leave summaries.</li>
+                    <li>To enhance system performance and user experience.</li>
+                </ul>
+
+                <h5 class="mt-4">3. Data Security</h5>
+                <p>
+                    We implement robust technical and organizational measures to secure your data from unauthorized access or misuse.
+                </p>
+
+                <h5 class="mt-4">4. Your Rights</h5>
+                <p>
+                    You may request to view, update, or delete your personal data. Please contact the administrator for further assistance.
+                </p>
+
+                <h5 class="mt-4">5. Contact Us</h5>
+                <p>
+                    If you have any questions about this Privacy Policy, please reach out to us at <a href="mailto:support@studentms.com">support@studentms.com</a>.
+                </p>
+
+                <div class="mt-5 text-end">
+                    <a href="@Url.Action("Index", "Home")" class="btn btn-outline-primary"><i class="bi bi-arrow-left"></i> Back to Home</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    footer {
+        background: linear-gradient(90deg, #2575fc, #6a11cb);
+        color: white;
+        padding: 0.5rem 0;
+        text-align: center;
+    }
+
+    footer a {
+        color: #ffd700;
+        text-decoration: none;
+    }
+
+    footer a:hover {
+        text-decoration: underline;
+    }
+</style>

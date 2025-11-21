@@ -1,0 +1,168 @@
+# Page snapshot
+
+```yaml
+- heading "StudentMS" [level=4]
+- text: 👋 Welcome,
+- strong
+- navigation:
+  - link " Dashboard":
+    - /url: /Dashboard
+  - text:  Students  Departments  Leave Applications  Attendance
+  - link " Logout":
+    - /url: /Auth/Logout
+- heading " Attendance" [level=2]
+- link " Mark Attendance":
+  - /url: /Attendances/Create
+- table:
+  - rowgroup:
+    - row "AttendanceDate InTime OutTime Status Actions":
+      - cell "AttendanceDate"
+      - cell "InTime"
+      - cell "OutTime"
+      - cell "Status"
+      - cell "Actions"
+  - rowgroup:
+    - row "2025-06-25 02:30:00 06:34:00 Present":
+      - cell "2025-06-25"
+      - cell "02:30:00"
+      - cell "06:34:00"
+      - cell "Present"
+      - cell:
+        - group:
+          - link "":
+            - /url: /Attendances/Edit/1
+          - link "":
+            - /url: /Attendances/Details/1
+          - link "":
+            - /url: /Attendances/Delete/1
+    - row "2025-06-22 03:10:00 06:10:00 Present":
+      - cell "2025-06-22"
+      - cell "03:10:00"
+      - cell "06:10:00"
+      - cell "Present"
+      - cell:
+        - group:
+          - link "":
+            - /url: /Attendances/Edit/2
+          - link "":
+            - /url: /Attendances/Details/2
+          - link "":
+            - /url: /Attendances/Delete/2
+    - row "2025-06-22 09:00:00 17:00:00 Present":
+      - cell "2025-06-22"
+      - cell "09:00:00"
+      - cell "17:00:00"
+      - cell "Present"
+      - cell:
+        - group:
+          - link "":
+            - /url: /Attendances/Edit/3
+          - link "":
+            - /url: /Attendances/Details/3
+          - link "":
+            - /url: /Attendances/Delete/3
+    - row "2025-06-22 09:00:00 17:00:00 Present":
+      - cell "2025-06-22"
+      - cell "09:00:00"
+      - cell "17:00:00"
+      - cell "Present"
+      - cell:
+        - group:
+          - link "":
+            - /url: /Attendances/Edit/4
+          - link "":
+            - /url: /Attendances/Details/4
+          - link "":
+            - /url: /Attendances/Delete/4
+    - row "2025-06-22 09:00:00 17:00:00 Present":
+      - cell "2025-06-22"
+      - cell "09:00:00"
+      - cell "17:00:00"
+      - cell "Present"
+      - cell:
+        - group:
+          - link "":
+            - /url: /Attendances/Edit/5
+          - link "":
+            - /url: /Attendances/Details/5
+          - link "":
+            - /url: /Attendances/Delete/5
+    - row "2025-06-22 09:00:00 17:00:00 Test-1750622975972":
+      - cell "2025-06-22"
+      - cell "09:00:00"
+      - cell "17:00:00"
+      - cell "Test-1750622975972"
+      - cell:
+        - group:
+          - link "":
+            - /url: /Attendances/Edit/6
+          - link "":
+            - /url: /Attendances/Details/6
+          - link "":
+            - /url: /Attendances/Delete/6
+    - row "2025-06-22 09:00:00 17:00:00 Test-1750623038823":
+      - cell "2025-06-22"
+      - cell "09:00:00"
+      - cell "17:00:00"
+      - cell "Test-1750623038823"
+      - cell:
+        - group:
+          - link "":
+            - /url: /Attendances/Edit/7
+          - link "":
+            - /url: /Attendances/Details/7
+          - link "":
+            - /url: /Attendances/Delete/7
+    - row "2025-06-22 09:00:00 17:00:00 Test-1750623290174":
+      - cell "2025-06-22"
+      - cell "09:00:00"
+      - cell "17:00:00"
+      - cell "Test-1750623290174"
+      - cell:
+        - group:
+          - link "":
+            - /url: /Attendances/Edit/8
+          - link "":
+            - /url: /Attendances/Details/8
+          - link "":
+            - /url: /Attendances/Delete/8
+    - row "2025-06-22 09:00:00 17:00:00 Test-1750623346246":
+      - cell "2025-06-22"
+      - cell "09:00:00"
+      - cell "17:00:00"
+      - cell "Test-1750623346246"
+      - cell:
+        - group:
+          - link "":
+            - /url: /Attendances/Edit/9
+          - link "":
+            - /url: /Attendances/Details/9
+          - link "":
+            - /url: /Attendances/Delete/9
+    - row "2025-07-01 09:00:00 17:00:00 Test-1750623659827":
+      - cell "2025-07-01"
+      - cell "09:00:00"
+      - cell "17:00:00"
+      - cell "Test-1750623659827"
+      - cell:
+        - group:
+          - link "":
+            - /url: /Attendances/Edit/10
+          - link "":
+            - /url: /Attendances/Details/10
+          - link "":
+            - /url: /Attendances/Delete/10
+    - row "2025-07-01 08:00:00 16:00:00 Test-1750623875192":
+      - cell "2025-07-01"
+      - cell "08:00:00"
+      - cell "16:00:00"
+      - cell "Test-1750623875192"
+      - cell:
+        - group:
+          - link "":
+            - /url: /Attendances/Edit/11
+          - link "":
+            - /url: /Attendances/Details/11
+          - link "":
+            - /url: /Attendances/Delete/11
+```

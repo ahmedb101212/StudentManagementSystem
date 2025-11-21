@@ -1,0 +1,43 @@
+# Page snapshot
+
+```yaml
+- heading "StudentMS" [level=4]
+- text: 👋 Welcome,
+- strong
+- navigation:
+  - link " Dashboard":
+    - /url: /Dashboard
+  - text:  Students  Departments  Leave Applications  Attendance
+  - link " Logout":
+    - /url: /Auth/Logout
+- heading " Add New Student" [level=2]
+- link " Back to List":
+  - /url: /Students
+- text: FullName
+- textbox "FullName"
+- text: Email
+- textbox "Email"
+- text: Phone
+- textbox "Phone"
+- text: Address
+- textbox "Address"
+- text: Gender
+- combobox "Gender":
+  - option "-- Select Gender --" [selected]
+  - option "Male"
+  - option "Female"
+  - option "Other"
+- text: DateOfBirth
+- textbox "DateOfBirth"
+- text: EnrollmentDate
+- textbox "EnrollmentDate"
+- text: Major
+- textbox "Major"
+- text: Status
+- combobox "Status":
+  - option "Active" [selected]
+  - option "Inactive"
+- text: CreatedAt
+- textbox "CreatedAt"
+- button " Save Student"
+```

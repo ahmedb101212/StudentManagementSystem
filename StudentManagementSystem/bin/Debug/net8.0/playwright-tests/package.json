@@ -1,0 +1,19 @@
+{
+  "name": "playwright-tests",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:report": "npx playwright test --reporter=line,allure-playwright",
+    "allure:serve": "npx allure serve ./playwright-report/allure-results"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.53.1",
+    "allure-playwright": "^3.3.0",
+    "playwright": "^1.53.1"
+  }
+}
